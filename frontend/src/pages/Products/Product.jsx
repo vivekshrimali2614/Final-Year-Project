@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import HeartIcon from "./HeartIcon";
 
 const Product = ({ product }) => {
+  console.log("IMAGE PATH:", product.image);
   return (
     <div className="w-44 md:w-48 lg:w-64 h-72 lg:h-80 overflow-hidden rounded-sm hover:shadow-lg border border-[#444444] pb-2">
       <div className="relative h-[75%]">

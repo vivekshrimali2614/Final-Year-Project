@@ -39,7 +39,7 @@ const AllProducts = () => {
                     <img
                       src={product.image}
                       alt={product.name}
-                      className="w-[10rem] object-contain object-center"
+                      className="w-full h-full object-cover hover"
                     />
                     <div className="p-4 flex flex-col justify-around">
                       <div className="flex justify-between">
